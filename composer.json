@@ -1,0 +1,18 @@
+{
+    "name": "canvasapilibrary/session-cache-wrapper",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Canvasapilibrary\\SessionCacheWrapper\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Marcel Bostelaar",
+            "email": "marcel.bostelaar@gmail.com"
+        }
+    ],
+    "require": {
+        "friendsofphp/proxy-manager-lts": "^1.0"
+    }
+}
